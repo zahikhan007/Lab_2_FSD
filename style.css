@@ -1,0 +1,27 @@
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+nav a{
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+@media(max-width:768px){
+
+    .products{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
